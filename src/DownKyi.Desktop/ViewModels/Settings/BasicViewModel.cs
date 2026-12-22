@@ -45,6 +45,30 @@ internal class BasicViewModel : ViewModelBase
         set => SetProperty(ref _themeAuto, value);
     }
 
+    private bool _themeApricot;
+
+    public bool ThemeApricot
+    {
+        get => _themeApricot;
+        set => SetProperty(ref _themeApricot, value);
+    }
+
+    private bool _themeSky;
+
+    public bool ThemeSky
+    {
+        get => _themeSky;
+        set => SetProperty(ref _themeSky, value);
+    }
+
+    private bool _themeMint;
+
+    public bool ThemeMint
+    {
+        get => _themeMint;
+        set => SetProperty(ref _themeMint, value);
+    }
+
     public bool ClassicHome => _settingsStore.Current.Basic.HomePageTheme == HomePageTheme.Classic;
     public bool ProjectorEyeHome => _settingsStore.Current.Basic.HomePageTheme == HomePageTheme.ProjectorEye;
     public bool WaveHome => _settingsStore.Current.Basic.HomePageTheme == HomePageTheme.Wave;
@@ -144,6 +168,15 @@ internal class BasicViewModel : ViewModelBase
             case ThemeMode.None:
             case ThemeMode.Default:
                 ThemeAuto = true;
+                break;
+            case ThemeMode.Apricot:
+                ThemeApricot = true;
+                break;
+            case ThemeMode.Sky:
+                ThemeSky = true;
+                break;
+            case ThemeMode.Mint:
+                ThemeMint = true;
                 break;
         }
 
