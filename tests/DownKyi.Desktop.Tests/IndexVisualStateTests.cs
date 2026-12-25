@@ -322,7 +322,7 @@ public sealed class IndexVisualStateTests
             window.KeyReleaseQwerty(PhysicalKey.Enter, RawInputModifiers.None);
             Assert.Equal("BV1xx411c7mD", Assert.Single(searches));
 
-            var buttons = new[] { "IndexParseButton", "IndexDownloadsButton", "IndexToolboxButton", "IndexSettingsButton", "IndexAccountButton" };
+            var buttons = new[] { "IndexParseButton", "IndexAccountButton", "IndexDownloadsButton", "IndexToolboxButton", "IndexSettingsButton" };
             foreach (var name in buttons)
             {
                 window.KeyPressQwerty(PhysicalKey.Tab, RawInputModifiers.None);
@@ -353,7 +353,7 @@ public sealed class IndexVisualStateTests
 
             Assert.Equal(2, searches.Count);
             Assert.Equal(
-                new[] { AppRoute.DownloadManager, AppRoute.Toolbox, AppRoute.Settings, loggedIn ? AppRoute.MySpace : AppRoute.Login },
+                new[] { loggedIn ? AppRoute.MySpace : AppRoute.Login, AppRoute.DownloadManager, AppRoute.Toolbox, AppRoute.Settings },
                 requests.Select(request => request.Route));
         }
         finally

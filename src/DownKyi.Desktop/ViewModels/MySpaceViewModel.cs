@@ -153,13 +153,13 @@ internal partial class MySpaceViewModel : ViewModelBase
                 route = AppRoute.MyFavorites;
                 return true;
             case 1:
-                route = AppRoute.MyBangumiFollow;
+                route = AppRoute.MyHistory;
                 return true;
             case 2:
-                route = AppRoute.MyToViewVideo;
+                route = AppRoute.MyBangumiFollow;
                 return true;
             case 3:
-                route = AppRoute.MyHistory;
+                route = AppRoute.MyToViewVideo;
                 return true;
             default:
                 route = default;
@@ -204,6 +204,12 @@ internal partial class MySpaceViewModel : ViewModelBase
         PackageList.Add(new SpaceItem
         {
             IsEnabled = true,
+            Image = NormalIcon.Current.History,
+            Title = DictionaryResource.GetString("History")
+        });
+        PackageList.Add(new SpaceItem
+        {
+            IsEnabled = true,
             Image = NormalIcon.Current.Subscription,
             Title = DictionaryResource.GetString("Subscription")
         });
@@ -212,12 +218,6 @@ internal partial class MySpaceViewModel : ViewModelBase
             IsEnabled = true,
             Image = NormalIcon.Current.ToView,
             Title = DictionaryResource.GetString("ToView")
-        });
-        PackageList.Add(new SpaceItem
-        {
-            IsEnabled = true,
-            Image = NormalIcon.Current.History,
-            Title = DictionaryResource.GetString("History")
         });
         PackageList.Add(new SpaceItem
         {

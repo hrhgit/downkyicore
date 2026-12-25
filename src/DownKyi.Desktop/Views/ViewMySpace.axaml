@@ -60,26 +60,6 @@
                     <Setter Property="BoxShadow" Value="{DynamicResource SpaceFocusInset3Shadow}" />
                 </Style>
             </ControlTheme>
-            <ControlTheme x:Key="SpaceStatusItem" TargetType="ListBoxItem" x:DataType="vmp:SpaceItem">
-                <Setter Property="IsEnabled" Value="{Binding IsEnabled}" />
-                <Setter Property="Cursor" Value="Hand" />
-                <Setter Property="Template">
-                    <ControlTemplate>
-                        <Border Name="StatusSurface" Padding="16,16" Background="Transparent">
-                            <ContentPresenter
-                                Content="{TemplateBinding Content}"
-                                ContentTemplate="{TemplateBinding ContentTemplate}"
-                                HorizontalContentAlignment="Stretch" />
-                        </Border>
-                    </ControlTemplate>
-                </Setter>
-                <Style Selector="^:pointerover /template/ Border#StatusSurface">
-                    <Setter Property="Background" Value="{DynamicResource BrushControlFillHover}" />
-                </Style>
-                <Style Selector="^:focus-visible /template/ Border#StatusSurface">
-                    <Setter Property="BoxShadow" Value="{DynamicResource SpaceFocusInset2Shadow}" />
-                </Style>
-            </ControlTheme>
         </ResourceDictionary>
     </UserControl.Resources>
     <Grid RowDefinitions="Auto,16,*" Margin="24,18,24,20">
@@ -245,34 +225,6 @@
                     </Grid>
                 </Grid>
                 <StackPanel IsVisible="{Binding ContentVisibility}">
-                    <Border BorderBrush="{DynamicResource SpaceInk}" BorderThickness="0,0,0,1">
-                        <ListBox
-                            Name="SpaceStatusList"
-                            Theme="{StaticResource SpaceList}"
-                            ItemContainerTheme="{StaticResource SpaceStatusItem}"
-                            ItemsSource="{Binding StatusList}"
-                            SelectedIndex="{Binding SelectedStatus}"
-                            SelectionMode="Single">
-                            <Interaction.Behaviors>
-                                <EventTriggerBehavior EventName="SelectionChanged">
-                                    <InvokeCommandAction Command="{Binding StatusListCommand}" />
-                                </EventTriggerBehavior>
-                            </Interaction.Behaviors>
-                            <ListBox.ItemsPanel>
-                                <ItemsPanelTemplate>
-                                    <UniformGrid Columns="5" />
-                                </ItemsPanelTemplate>
-                            </ListBox.ItemsPanel>
-                            <ListBox.ItemTemplate>
-                                <DataTemplate x:DataType="vmp:SpaceItem">
-                                    <StackPanel Spacing="2">
-                                        <TextBlock Text="{Binding Subtitle}" FontSize="40" FontWeight="Bold" Foreground="{DynamicResource SpaceInk}" />
-                                        <TextBlock Text="{Binding Title}" FontSize="12" Foreground="{DynamicResource SpaceMuted}" />
-                                    </StackPanel>
-                                </DataTemplate>
-                            </ListBox.ItemTemplate>
-                        </ListBox>
-                    </Border>
                     <TextBlock
                         Text="{DynamicResource PersonalLibrary}"
                         FontSize="28"

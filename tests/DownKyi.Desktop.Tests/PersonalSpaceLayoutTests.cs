@@ -15,7 +15,7 @@ namespace DownKyi.Desktop.Tests;
 
 public sealed class PersonalSpaceLayoutTests
 {
-    private static readonly string[] PackageTitles = ["收藏夹", "我的订阅", "稍后再看", "历史记录", "Bilibili 动态"];
+    private static readonly string[] PackageTitles = ["收藏夹", "历史记录", "我的订阅", "稍后再看", "Bilibili 动态"];
 
     [AvaloniaFact]
     public Task PersonalHeadersContainTheirContentInEveryInteractionState()

@@ -50,8 +50,11 @@
     <Style Selector=".poster :is(Control).poster-only">
         <Setter Property="IsVisible" Value="True" />
     </Style>
-    <Style Selector="Button#IndexDownloadsButton">
+    <Style Selector="Button#IndexAccountButton">
         <Setter Property="Margin" Value="0,12,4,0" />
+    </Style>
+    <Style Selector="Button#IndexDownloadsButton">
+        <Setter Property="Margin" Value="4,12,4,0" />
     </Style>
     <Style Selector="Button#IndexToolboxButton">
         <Setter Property="Margin" Value="4,12,4,0" />

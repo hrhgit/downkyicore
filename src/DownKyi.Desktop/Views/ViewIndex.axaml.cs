@@ -46,7 +46,6 @@ internal partial class ViewIndex : UserControl
         IndexLayout.ColumnDefinitions[0].Width = new GridLength(animated ? 0 : 64);
         IndexMain.RowDefinitions[0].Height = new GridLength(animated ? 58 : 56);
         IndexSearch.ColumnDefinitions[1].Width = new GridLength(animated ? 144 : 92);
-        IndexAccountButton.VerticalAlignment = animated ? VerticalAlignment.Center : VerticalAlignment.Top;
         UpdateLayoutForSize(Bounds.Size);
     }
 

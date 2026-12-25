@@ -164,27 +164,6 @@
                 <TextBlock Text="{DynamicResource AppName}" FontFamily="{DynamicResource ProgramFont}" FontSize="18" FontWeight="Bold"
                            VerticalAlignment="Center" Foreground="{DynamicResource SpaceInk}" />
             </StackPanel>
-            <Button x:Name="IndexAccountButton" Grid.Row="0" HorizontalAlignment="Right" VerticalAlignment="Top"
-                    Theme="{StaticResource IndexButton}" Padding="8,6" TabIndex="5"
-                    Command="{Binding LoginCommand}">
-                <StackPanel Orientation="Horizontal" Spacing="10">
-                    <Border Width="32" Height="32" CornerRadius="16" ClipToBounds="True" Background="{DynamicResource SpaceHover}">
-                        <Grid>
-                            <Path Width="22" Height="26" Stretch="Uniform" Fill="{DynamicResource SpaceMuted}"
-                                  Data="M 11,0 A 5,5 0 1 1 11,10 A 5,5 0 1 1 11,0 M 0,26 L 0,24 A 11,11 0 0 1 22,24 L 22,26 Z" />
-                            <Image x:Name="IndexAvatar" Width="32" Height="32" Stretch="UniformToFill" asyncImageLoader:ImageLoader.Source="{Binding Header}">
-                                <Image.Clip><EllipseGeometry Center="16,16" RadiusX="16" RadiusY="16" /></Image.Clip>
-                            </Image>
-                        </Grid>
-                    </Border>
-                    <TextBlock VerticalAlignment="Center" FontSize="15" FontWeight="SemiBold" Text="{DynamicResource Login}"
-                               IsVisible="{Binding UserName,Converter={x:Static StringConverters.IsNullOrEmpty}}" />
-                    <TextBlock VerticalAlignment="Center" FontSize="15" FontWeight="SemiBold" Text="{DynamicResource PersonalSpaceHeadline}"
-                               IsVisible="{Binding UserName,Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
-                    <Path Width="12" Height="12" VerticalAlignment="Center" Stretch="Uniform" Data="M 1,11 L 11,1 M 1,1 L 11,1 L 11,11"
-                          Stroke="{DynamicResource SpaceInk}" StrokeThickness="1.5" />
-                </StackPanel>
-            </Button>
             <Grid Classes="classic-only" x:Name="IndexHero" Grid.Row="1" Margin="0,24" IsHitTestVisible="False">
                 <Viewbox Stretch="Uniform" HorizontalAlignment="Left">
                     <Grid x:Name="IndexWordmarkLayout" RowDefinitions="Auto,Auto">
@@ -219,14 +198,42 @@
                     </StackPanel>
                 </Button>
             </Grid>
-            <Grid x:Name="IndexNavigation" Grid.Row="4" ColumnDefinitions="*,*,*">
-                <Border Classes="classic-only" Grid.ColumnSpan="3" Height="1" VerticalAlignment="Top" Background="{DynamicResource SpaceRule}" />
+            <Grid x:Name="IndexNavigation" Grid.Row="4" ColumnDefinitions="*,*,*,*">
+                <Border Classes="classic-only" Grid.ColumnSpan="4" Height="1" VerticalAlignment="Top" Background="{DynamicResource SpaceRule}" />
                 <Border Classes="classic-only" Grid.Column="1" BorderBrush="{DynamicResource SpaceRule}" BorderThickness="1,0,0,0" Margin="0,16,0,0" />
                 <Border Classes="classic-only" Grid.Column="2" BorderBrush="{DynamicResource SpaceRule}" BorderThickness="1,0,0,0" Margin="0,16,0,0" />
-                <Button x:Name="IndexDownloadsButton" Grid.Column="0" Theme="{StaticResource IndexButton}"
-                        Command="{Binding DownloadManagerCommand}" TabIndex="2">
+                <Border Classes="classic-only" Grid.Column="3" BorderBrush="{DynamicResource SpaceRule}" BorderThickness="1,0,0,0" Margin="0,16,0,0" />
+                <Button x:Name="IndexAccountButton" Grid.Column="0" Theme="{StaticResource IndexButton}"
+                        Command="{Binding LoginCommand}" TabIndex="2">
                     <Grid RowDefinitions="Auto,*,Auto">
                         <TextBlock Classes="nav-number" Text="01" FontFamily="Cascadia Mono,Consolas,monospace" />
+                        <Path Classes="poster-only" HorizontalAlignment="Right" Width="14" Height="14" Stretch="Uniform"
+                              Data="M1 15 L15 1 M2 1 H15 V14" Stroke="{DynamicResource SpaceInk}" StrokeThickness="1.75" />
+                        <Grid Grid.Row="2" ColumnDefinitions="24,*,12">
+                            <Border Width="22" Height="22" CornerRadius="11" ClipToBounds="True" Background="{DynamicResource SpaceHover}">
+                                <Grid>
+                                    <Path Width="14" Height="16" Stretch="Uniform" Fill="{DynamicResource SpaceInk}"
+                                          Data="M 11,0 A 5,5 0 1 1 11,10 A 5,5 0 1 1 11,0 M 0,26 L 0,24 A 11,11 0 0 1 22,24 L 22,26 Z" />
+                                    <Image x:Name="IndexAvatar" Width="22" Height="22" Stretch="UniformToFill" asyncImageLoader:ImageLoader.Source="{Binding Header}">
+                                        <Image.Clip><EllipseGeometry Center="11,11" RadiusX="11" RadiusY="11" /></Image.Clip>
+                                    </Image>
+                                </Grid>
+                            </Border>
+                            <TextBlock Classes="nav-title" Grid.Column="1" Margin="8,0,0,0" VerticalAlignment="Center"
+                                       Text="{DynamicResource Login}"
+                                       IsVisible="{Binding UserName,Converter={x:Static StringConverters.IsNullOrEmpty}}" />
+                            <TextBlock Classes="nav-title" Grid.Column="1" Margin="8,0,0,0" VerticalAlignment="Center"
+                                       Text="{DynamicResource PersonalSpaceHeadline}"
+                                       IsVisible="{Binding UserName,Converter={x:Static StringConverters.IsNotNullOrEmpty}}" />
+                            <Path Classes="classic-only" Grid.Column="2" Width="7" Height="12" VerticalAlignment="Center" Stretch="Uniform"
+                                  Data="M 1,1 L 6,6 L 1,11" Stroke="{DynamicResource SpaceInk}" StrokeThickness="1.5" />
+                        </Grid>
+                    </Grid>
+                </Button>
+                <Button x:Name="IndexDownloadsButton" Grid.Column="1" Theme="{StaticResource IndexButton}"
+                        Command="{Binding DownloadManagerCommand}" TabIndex="3">
+                    <Grid RowDefinitions="Auto,*,Auto">
+                        <TextBlock Classes="nav-number" Text="02" FontFamily="Cascadia Mono,Consolas,monospace" />
                         <Path Classes="poster-only" HorizontalAlignment="Right" Width="14" Height="14" Stretch="Uniform"
                               Data="M1 15 L15 1 M2 1 H15 V14" Stroke="{DynamicResource SpaceInk}" StrokeThickness="1.75" />
                         <Grid Grid.Row="2" ColumnDefinitions="24,*,12">
@@ -239,10 +246,10 @@
                         </Grid>
                     </Grid>
                 </Button>
-                <Button x:Name="IndexToolboxButton" Grid.Column="1" Theme="{StaticResource IndexButton}"
-                        Command="{Binding ToolboxCommand}" TabIndex="3">
+                <Button x:Name="IndexToolboxButton" Grid.Column="2" Theme="{StaticResource IndexButton}"
+                        Command="{Binding ToolboxCommand}" TabIndex="4">
                     <Grid RowDefinitions="Auto,*,Auto">
-                        <TextBlock Classes="nav-number" Text="02" FontFamily="Cascadia Mono,Consolas,monospace" />
+                        <TextBlock Classes="nav-number" Text="03" FontFamily="Cascadia Mono,Consolas,monospace" />
                         <Path Classes="poster-only" HorizontalAlignment="Right" Width="14" Height="14" Stretch="Uniform"
                               Data="M1 15 L15 1 M2 1 H15 V14" Stroke="{DynamicResource SpaceInk}" StrokeThickness="1.75" />
                         <Grid Grid.Row="2" ColumnDefinitions="24,*,12">
@@ -255,10 +262,10 @@
                         </Grid>
                     </Grid>
                 </Button>
-                <Button x:Name="IndexSettingsButton" Grid.Column="2" Theme="{StaticResource IndexButton}"
-                        Command="{Binding SettingsCommand}" TabIndex="4">
+                <Button x:Name="IndexSettingsButton" Grid.Column="3" Theme="{StaticResource IndexButton}"
+                        Command="{Binding SettingsCommand}" TabIndex="5">
                     <Grid RowDefinitions="Auto,*,Auto">
-                        <TextBlock Classes="nav-number" Text="03" FontFamily="Cascadia Mono,Consolas,monospace" />
+                        <TextBlock Classes="nav-number" Text="04" FontFamily="Cascadia Mono,Consolas,monospace" />
                         <Path Classes="poster-only" HorizontalAlignment="Right" Width="14" Height="14" Stretch="Uniform"
                               Data="M1 15 L15 1 M2 1 H15 V14" Stroke="{DynamicResource SpaceInk}" StrokeThickness="1.75" />
                         <Grid Grid.Row="2" ColumnDefinitions="24,*,12">

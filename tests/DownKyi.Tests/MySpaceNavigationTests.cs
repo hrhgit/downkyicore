@@ -46,9 +46,9 @@ public sealed class MySpaceNavigationTests : IDisposable
 
     [Theory]
     [InlineData(0, AppRoute.MyFavorites)]
-    [InlineData(1, AppRoute.MyBangumiFollow)]
-    [InlineData(2, AppRoute.MyToViewVideo)]
-    [InlineData(3, AppRoute.MyHistory)]
+    [InlineData(1, AppRoute.MyHistory)]
+    [InlineData(2, AppRoute.MyBangumiFollow)]
+    [InlineData(3, AppRoute.MyToViewVideo)]
     public async Task InternalPackageUsesTypedNavigationAndResetsSelection(
         int selectedPackage,
         AppRoute expectedRoute)
