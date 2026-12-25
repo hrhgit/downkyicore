@@ -13,12 +13,12 @@
     <Color x:Key="ColorWarning">#FFFF4D3C</Color>
     <Color x:Key="ColorWarningForeground">#FF0F0F0F</Color>
 
-    <Color x:Key="ColorPrimary">#FF3EA6FF</Color>
-    <Color x:Key="ColorPrimaryTranslucent">#C83EA6FF</Color>
-    <Color x:Key="ColorPrimaryTranslucent2">#7F3EA6FF</Color>
-    <Color x:Key="ColorPrimaryTranslucent3">#333EA6FF</Color>
+    <Color x:Key="ColorPrimary">#FF06AEEC</Color>
+    <Color x:Key="ColorPrimaryTranslucent">#C806AEEC</Color>
+    <Color x:Key="ColorPrimaryTranslucent2">#7F06AEEC</Color>
+    <Color x:Key="ColorPrimaryTranslucent3">#3306AEEC</Color>
 
-    <Color x:Key="ColorSecond">#FFFB7299</Color>
+    <Color x:Key="ColorSecond">#FF06AEEC</Color>
 
     <Color x:Key="ColorSurfaceBase">#FF0F0F0F</Color>
     <Color x:Key="ColorSurfaceRaised">#FF212121</Color>
@@ -32,15 +32,15 @@
     <Color x:Key="ColorControlFillHover">#24FFFFFF</Color>
     <Color x:Key="ColorControlFillPressed">#33FFFFFF</Color>
     <Color x:Key="ColorControlStroke">#33FFFFFF</Color>
-    <Color x:Key="ColorControlStrokeFocus">#FF1C62B9</Color>
+    <Color x:Key="ColorControlStrokeFocus">#FF06AEEC</Color>
     <Color x:Key="ColorSelectionFill">#33FFFFFF</Color>
     <Color x:Key="ColorToggleTrack">#FF717171</Color>
     <Color x:Key="ColorToggleThumbOff">#FFAAAAAA</Color>
 
-    <Color x:Key="ColorForeground">#FF00A1D6</Color>
+    <Color x:Key="ColorForeground">#FF06AEEC</Color>
     <Color x:Key="ColorBackground">#FF0F0F0F</Color>
     <Color x:Key="ColorForegroundDark">#FFFFFFFF</Color>
-    <Color x:Key="ColorBackgroundDark">#FF00A1D6</Color>
+    <Color x:Key="ColorBackgroundDark">#FF06AEEC</Color>
     <Color x:Key="ColorForegroundGrey">#FFBDBDBD</Color>
     <Color x:Key="ColorForegroundGrey2">#FFE4E4E4</Color>
     <Color x:Key="ColorBackgroundGrey">#FFBDBDBD</Color>
@@ -56,7 +56,7 @@
     <Color x:Key="ColorImageBackground">#7FD0D0D0</Color>
 
     <Color x:Key="ColorProgressTrack">#FFE4E4E4</Color>
-    <Color x:Key="ColorProgressIndicator">#FFF3CB85</Color>
+    <Color x:Key="ColorProgressIndicator">#FF06AEEC</Color>
 
     <Color x:Key="ColorText">Black</Color>
     <Color x:Key="ColorTextDark">#FFC7C7C7</Color>
@@ -64,7 +64,7 @@
     <Color x:Key="ColorTextGrey2">#FF8A8A8A</Color>
 
     <Color x:Key="ColorMoney">#FFFFAE00</Color>
-    <Color x:Key="ColorPublication">#FF02B5DA</Color>
+    <Color x:Key="ColorPublication">#FF06AEEC</Color>
 
     <Color x:Key="ColorTabHeaderGrey">#FF141414</Color>
     <Color x:Key="ColorHeaderGrey">#FFF4F4F4</Color>
@@ -73,6 +73,6 @@
     <Color x:Key="ColorBorderTranslucent">#7F999999</Color>
     <Color x:Key="ColorBorderTranslucent100">#99000000</Color>
 
-    <Color x:Key="ColorDataGridHighlight">#096085</Color>
+    <Color x:Key="ColorDataGridHighlight">#144A61</Color>
 
 </ResourceDictionary>

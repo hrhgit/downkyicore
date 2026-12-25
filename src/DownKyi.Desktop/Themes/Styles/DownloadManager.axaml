@@ -5,7 +5,7 @@
                     xmlns:vm="clr-namespace:DownKyi.ViewModels">
     <ResourceDictionary.ThemeDictionaries>
         <ResourceDictionary x:Key="Default">
-            <SolidColorBrush x:Key="DownloadWarning">#B63025</SolidColorBrush>
+            <SolidColorBrush x:Key="DownloadWarning">#B64943</SolidColorBrush>
         </ResourceDictionary>
         <ResourceDictionary x:Key="Dark">
             <SolidColorBrush x:Key="DownloadWarning">#FF8270</SolidColorBrush>

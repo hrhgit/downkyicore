@@ -8,9 +8,9 @@
             </ResourceDictionary.MergedDictionaries>
             <ResourceDictionary.ThemeDictionaries>
                 <ResourceDictionary x:Key="Default">
-                    <SolidColorBrush x:Key="ConfirmationButtonFill">#D6D7D1</SolidColorBrush>
-                    <SolidColorBrush x:Key="ConfirmationButtonHover">#C7CAC2</SolidColorBrush>
-                    <SolidColorBrush x:Key="ConfirmationButtonPressed">#B9BFB5</SolidColorBrush>
+                    <SolidColorBrush x:Key="ConfirmationButtonFill">#E2EBF2</SolidColorBrush>
+                    <SolidColorBrush x:Key="ConfirmationButtonHover">#D3E1EC</SolidColorBrush>
+                    <SolidColorBrush x:Key="ConfirmationButtonPressed">#C3D6E5</SolidColorBrush>
                 </ResourceDictionary>
                 <ResourceDictionary x:Key="Dark">
                     <SolidColorBrush x:Key="ConfirmationButtonFill">#3B403B</SolidColorBrush>

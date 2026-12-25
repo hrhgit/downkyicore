@@ -8,7 +8,7 @@
 
     <UserControl.Styles>
         <Style Selector="Border#CurrentPage">
-            <Setter Property="Background" Value="#FF00A1D6" />
+            <Setter Property="Background" Value="#FF06AEEC" />
         </Style>
         <Style Selector="TextBlock#CurrentPageText">
             <Setter Property="Foreground" Value="{DynamicResource BrushText}" />
@@ -63,7 +63,7 @@
                     <DrawingGroup.Transform>
                         <TranslateTransform X="0" Y="1.7763568394002505E-15" />
                     </DrawingGroup.Transform>
-                    <GeometryDrawing Brush="#FF00A1D6"
+                    <GeometryDrawing Brush="#FF06AEEC"
                                      Geometry="F1 M1024,1024z M0,0z M345.49,512L778.27,80.69Q791.47,66.02 791.47,46.95 791.47,27.88 777.54,13.94 763.6,-1.77635683940025E-15 744.53,-1.77635683940025E-15 725.46,-1.77635683940025E-15 710.79,14.67L247.2,478.26Q232.53,492.93 232.53,512 232.53,531.07 247.2,545.74L710.79,1009.33Q725.46,1024 744.53,1024 763.6,1024 777.54,1010.07 791.47,996.13 791.47,977.06 791.47,957.98 778.27,943.31L345.49,512z" />
                 </DrawingGroup>
             </DrawingImage.Drawing>
@@ -86,7 +86,7 @@
                     <DrawingGroup.Transform>
                         <TranslateTransform X="0" Y="1.7763568394002505E-15" />
                     </DrawingGroup.Transform>
-                    <GeometryDrawing Brush="#FF00A1D6"
+                    <GeometryDrawing Brush="#FF06AEEC"
                                      Geometry="F1 M1024,1024z M0,0z M678.51,512L245.73,80.69Q232.53,66.02 232.53,46.95 232.53,27.88 246.46,13.94 260.4,-1.77635683940025E-15 279.47,-1.77635683940025E-15 298.54,-1.77635683940025E-15 313.21,14.67L776.8,478.26Q791.47,492.93 791.47,512 791.47,531.07 776.8,545.74L313.21,1009.33Q298.54,1024 279.47,1024 260.4,1024 246.46,1010.07 232.53,996.13 232.53,977.06 232.53,957.98 245.73,943.31L678.51,512z" />
                 </DrawingGroup>
             </DrawingImage.Drawing>

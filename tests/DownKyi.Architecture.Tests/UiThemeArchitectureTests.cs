@@ -270,7 +270,7 @@ public sealed class UiThemeArchitectureTests
             darkPalette,
             StringComparison.Ordinal);
         Assert.Contains(
-            "<Color x:Key=\"ColorControlStrokeFocus\">#FF1C62B9</Color>",
+            "<Color x:Key=\"ColorControlStrokeFocus\">#FF06AEEC</Color>",
             darkPalette,
             StringComparison.Ordinal);
     }

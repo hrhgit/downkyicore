@@ -6,20 +6,20 @@
 
     <Color x:Key="ColorSystemBtnTint">#FFFFFFFF</Color>
     <Color x:Key="ColorSystemBtnTintDark">#FF181D22</Color>
-    <Color x:Key="ColorSystemBtnHover">#FFCFE5F3</Color>
-    <Color x:Key="ColorSystemBtnPressed">#FFB2D5EB</Color>
+    <Color x:Key="ColorSystemBtnHover">#FFC8EDFB</Color>
+    <Color x:Key="ColorSystemBtnPressed">#FFA0DFF9</Color>
     <Color x:Key="ColorCloseBtnHover">#FFD96B6B</Color>
     <Color x:Key="ColorCloseBtnPressed">#FFE59292</Color>
 
     <Color x:Key="ColorWarning">#FFD46057</Color>
     <Color x:Key="ColorWarningForeground">#FF181D22</Color>
 
-    <Color x:Key="ColorPrimary">#FF236891</Color>
-    <Color x:Key="ColorPrimaryTranslucent">#C8236891</Color>
-    <Color x:Key="ColorPrimaryTranslucent2">#7F236891</Color>
-    <Color x:Key="ColorPrimaryTranslucent3">#33236891</Color>
+    <Color x:Key="ColorPrimary">#FF0079A8</Color>
+    <Color x:Key="ColorPrimaryTranslucent">#C80079A8</Color>
+    <Color x:Key="ColorPrimaryTranslucent2">#7F0079A8</Color>
+    <Color x:Key="ColorPrimaryTranslucent3">#330079A8</Color>
 
-    <Color x:Key="ColorSecond">#FF6EB5E0</Color>
+    <Color x:Key="ColorSecond">#FF06AEEC</Color>
 
     <Color x:Key="ColorSurfaceBase">#FFF7F9FB</Color>
     <Color x:Key="ColorSurfaceRaised">#FFEAF0F5</Color>
@@ -33,15 +33,15 @@
     <Color x:Key="ColorControlFillHover">#12181D22</Color>
     <Color x:Key="ColorControlFillPressed">#1A181D22</Color>
     <Color x:Key="ColorControlStroke">#FFCDD6DF</Color>
-    <Color x:Key="ColorControlStrokeFocus">#FF6EB5E0</Color>
-    <Color x:Key="ColorSelectionFill">#FFDCECF7</Color>
+    <Color x:Key="ColorControlStrokeFocus">#FF06AEEC</Color>
+    <Color x:Key="ColorSelectionFill">#FFD9F2FC</Color>
     <Color x:Key="ColorToggleTrack">#FF7D8A96</Color>
     <Color x:Key="ColorToggleThumbOff">#FF525D67</Color>
 
-    <Color x:Key="ColorForeground">#FF236891</Color>
+    <Color x:Key="ColorForeground">#FF0079A8</Color>
     <Color x:Key="ColorBackground">#FFF7F9FB</Color>
     <Color x:Key="ColorForegroundDark">#FFFFFFFF</Color>
-    <Color x:Key="ColorBackgroundDark">#FF6EB5E0</Color>
+    <Color x:Key="ColorBackgroundDark">#FF06AEEC</Color>
     <Color x:Key="ColorForegroundGrey">#FFBCC6D0</Color>
     <Color x:Key="ColorForegroundGrey2">#FFE3E9EF</Color>
     <Color x:Key="ColorBackgroundGrey">#FFBCC6D0</Color>
@@ -65,7 +65,7 @@
     <Color x:Key="ColorImageBackground">#7FDCE3EA</Color>
 
     <Color x:Key="ColorProgressTrack">#FFDCE3EA</Color>
-    <Color x:Key="ColorProgressIndicator">#FF6EB5E0</Color>
+    <Color x:Key="ColorProgressIndicator">#FF06AEEC</Color>
 
     <Color x:Key="ColorText">#FFFFFFFF</Color>
     <Color x:Key="ColorTextDark">#FF181D22</Color>
@@ -73,17 +73,17 @@
     <Color x:Key="ColorTextGrey2">#FF5E6A75</Color>
 
     <Color x:Key="ColorMoney">#FFC49040</Color>
-    <Color x:Key="ColorPublication">#FF236891</Color>
+    <Color x:Key="ColorPublication">#FF0079A8</Color>
 
-    <Color x:Key="ColorDataGridHighlight">#FFDCECF7</Color>
+    <Color x:Key="ColorDataGridHighlight">#FFD9F2FC</Color>
 
-    <Color x:Key="ColorBrand">#FF6EB5E0</Color>
+    <Color x:Key="ColorBrand">#FF06AEEC</Color>
 
-    <Color x:Key="SystemAccentColor">#FF6EB5E0</Color>
-    <Color x:Key="SystemAccentColorDark1">#FF4C9BCA</Color>
-    <Color x:Key="SystemAccentColorDark2">#FF3180B0</Color>
-    <Color x:Key="SystemAccentColorDark3">#FF236891</Color>
-    <Color x:Key="SystemAccentColorLight1">#FF8CC5E7</Color>
-    <Color x:Key="SystemAccentColorLight2">#FFAED6EE</Color>
-    <Color x:Key="SystemAccentColorLight3">#FFD4EAF7</Color>
+    <Color x:Key="SystemAccentColor">#FF06AEEC</Color>
+    <Color x:Key="SystemAccentColorDark1">#FF0496CC</Color>
+    <Color x:Key="SystemAccentColorDark2">#FF027EAC</Color>
+    <Color x:Key="SystemAccentColorDark3">#FF00678D</Color>
+    <Color x:Key="SystemAccentColorLight1">#FF38BFF0</Color>
+    <Color x:Key="SystemAccentColorLight2">#FF70D1F4</Color>
+    <Color x:Key="SystemAccentColorLight3">#FFC2ECFC</Color>
 </ResourceDictionary>
