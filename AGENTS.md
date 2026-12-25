@@ -138,3 +138,16 @@ flight-recorder evidence.
 Do not weaken analyzers, relevant architecture tests, secret scanning or
 platform checks to make a change green. A passing build alone does not prove
 runtime behavior.
+
+## Harness
+
+### Fork UI & Theme Invariants (preserve across upstream syncs)
+
+- Theme & color system: keep `#06AEEC` (with AA light-background text `#0079A8`) as the primary default/light/dark accent and keep the three bright soft themes (`Apricot`, `Sky`, `Mint`). Do not restore upstream's `#EF592D` warm-orange/beige default palette or `#00A1D6` legacy blue when syncing upstream.
+- Home page navigation: keep the account / My Space entry (`IndexAccountButton`) inside the bottom 4-column navigation bar as the leftmost first slot (`01`), styled identically to Download Manager (`02`), Toolbox (`03`), and Settings (`04`), instead of restoring it to the top-right corner.
+- My Space layout: do not render the middle 5-column numeric status strip (`SpaceStatusList`), and keep `History` immediately after `Favorites` (`Favorites` → `History` → `Subscription` → `ToView` → `BilibiliDynamics`).
+- UI test policy: do not reintroduce assertions that hardcode specific hex color values, font families, font sizes, or aesthetic class names; retain structural and behavioral guards (missing resource keys, language catalog consistency, theme registration, virtualization, dynamic theme switching).
+
+### macOS Local Updates
+
+- Local macOS rebuilds/installs use `script/macos/update-local.sh` signed with a stable local `Apple Development:` identity (rather than ad-hoc `-`) so macOS Keychain continues honoring `Always Allow` for `cn.bzdrs.downkyi.login` across updates.
