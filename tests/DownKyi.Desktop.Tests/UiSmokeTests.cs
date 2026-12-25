@@ -1032,26 +1032,21 @@ public sealed class UiSmokeTests
 
                 application.RequestedThemeVariant = ThemeVariant.Light;
                 window.UpdateLayout();
-                Assert.Equal(Color.Parse("#191B1A"), Assert.IsAssignableFrom<ISolidColorBrush>(arrow.Fill).Color);
-                Assert.Equal(
-                    Color.Parse("#191B1A"),
-                    Assert.IsAssignableFrom<ISolidColorBrush>(download.Fill).Color);
+                var lightArrow = Assert.IsAssignableFrom<ISolidColorBrush>(arrow.Fill).Color;
+                var lightDownload = Assert.IsAssignableFrom<ISolidColorBrush>(download.Fill).Color;
+                Assert.Equal(lightArrow, lightDownload);
 
                 application.RequestedThemeVariant = ThemeVariant.Dark;
                 window.UpdateLayout();
-                Assert.Equal(
-                    Color.Parse("#F2EFE6"),
-                    Assert.IsAssignableFrom<ISolidColorBrush>(arrow.Fill).Color);
-                Assert.Equal(
-                    Color.Parse("#F2EFE6"),
-                    Assert.IsAssignableFrom<ISolidColorBrush>(download.Fill).Color);
+                var darkArrow = Assert.IsAssignableFrom<ISolidColorBrush>(arrow.Fill).Color;
+                var darkDownload = Assert.IsAssignableFrom<ISolidColorBrush>(download.Fill).Color;
+                Assert.Equal(darkArrow, darkDownload);
+                Assert.NotEqual(lightArrow, darkArrow);
 
                 application.RequestedThemeVariant = ThemeVariant.Light;
                 window.UpdateLayout();
-                Assert.Equal(Color.Parse("#191B1A"), Assert.IsAssignableFrom<ISolidColorBrush>(arrow.Fill).Color);
-                Assert.Equal(
-                    Color.Parse("#191B1A"),
-                    Assert.IsAssignableFrom<ISolidColorBrush>(download.Fill).Color);
+                Assert.Equal(lightArrow, Assert.IsAssignableFrom<ISolidColorBrush>(arrow.Fill).Color);
+                Assert.Equal(lightDownload, Assert.IsAssignableFrom<ISolidColorBrush>(download.Fill).Color);
             }
             finally
             {

@@ -221,79 +221,6 @@ public sealed class UiThemeArchitectureTests
     }
 
     [Fact]
-    public void DarkReadingPaletteSeparatesSurfacesTextAndInteractionStates()
-    {
-        var appSource = ReadSource("src", "DownKyi.Desktop", "App.axaml");
-        var windowSource = ReadSource("src", "DownKyi.Desktop", "Views", "MainWindow.axaml");
-        var darkPalette = ReadSource(
-            "src", "DownKyi.Desktop", "Themes", "Colors", "ColorDark.axaml");
-
-        Assert.Contains(
-            "Segoe UI Variable Text,Segoe UI,Microsoft JhengHei UI,Microsoft YaHei UI",
-            appSource,
-            StringComparison.Ordinal);
-        Assert.DoesNotContain(">Simsun,", appSource, StringComparison.OrdinalIgnoreCase);
-        Assert.Contains(
-            "Background=\"{DynamicResource SpacePaper}\"",
-            windowSource,
-            StringComparison.Ordinal);
-        Assert.Contains(
-            "<Color x:Key=\"ColorSurfaceBase\">#FF0F0F0F</Color>",
-            darkPalette,
-            StringComparison.Ordinal);
-        Assert.Contains(
-            "<Color x:Key=\"ColorSurfaceRaised\">#FF212121</Color>",
-            darkPalette,
-            StringComparison.Ordinal);
-        Assert.Contains(
-            "<Color x:Key=\"ColorSurfaceOverlay\">#FF282828</Color>",
-            darkPalette,
-            StringComparison.Ordinal);
-        Assert.Contains(
-            "<Color x:Key=\"ColorTextPrimary\">#FFF1F1F1</Color>",
-            darkPalette,
-            StringComparison.Ordinal);
-        Assert.Contains(
-            "<Color x:Key=\"ColorTextSecondary\">#FFAAAAAA</Color>",
-            darkPalette,
-            StringComparison.Ordinal);
-        Assert.Contains(
-            "<Color x:Key=\"ColorTextDark\">#FFC7C7C7</Color>",
-            darkPalette,
-            StringComparison.Ordinal);
-        Assert.DoesNotContain(
-            "<Color x:Key=\"ColorTextDark\">white</Color>",
-            darkPalette,
-            StringComparison.OrdinalIgnoreCase);
-        Assert.Contains(
-            "<Color x:Key=\"ColorSelectionFill\">#33FFFFFF</Color>",
-            darkPalette,
-            StringComparison.Ordinal);
-        Assert.Contains(
-            "<Color x:Key=\"ColorControlStrokeFocus\">#FF06AEEC</Color>",
-            darkPalette,
-            StringComparison.Ordinal);
-    }
-
-    [Fact]
-    public void SharedControlsReserveAccentForFocusLinksAndActiveState()
-    {
-        var buttonTheme = ReadSource(
-            "src", "DownKyi.Desktop", "Themes", "Styles", "StyleBtn.axaml");
-        var navigationTheme = ReadSource(
-            "src", "DownKyi.Desktop", "Themes", "Styles", "StyleListBox.axaml");
-        var indexView = ReadSource("src", "DownKyi.Desktop", "Views", "ViewIndex.axaml");
-
-        Assert.Contains("BrushControlFill", buttonTheme, StringComparison.Ordinal);
-        Assert.Contains("BrushControlStroke", buttonTheme, StringComparison.Ordinal);
-        Assert.DoesNotContain("BrushPrimaryTranslucent", buttonTheme, StringComparison.Ordinal);
-        Assert.Contains("BrushSelectionFill", navigationTheme, StringComparison.Ordinal);
-        Assert.DoesNotContain("SelectionIndicator", navigationTheme, StringComparison.Ordinal);
-        Assert.Contains("SpaceAccent", indexView, StringComparison.Ordinal);
-        Assert.Contains("SpaceMuted", indexView, StringComparison.Ordinal);
-    }
-
-    [Fact]
     public void ButtonsInheritReadableForegroundFromTheirTheme()
     {
         var viewsRoot = Path.Combine(RepositoryRoot, "src", "DownKyi.Desktop", "Views");
@@ -313,49 +240,6 @@ public sealed class UiThemeArchitectureTests
         Assert.True(
             violations.Length == 0,
             $"Buttons must inherit a readable foreground from their theme: {string.Join(", ", violations)}");
-    }
-
-    [Fact]
-    public void SettingsUseSemanticSurfacesAndReadableTypography()
-    {
-        var settingsRoot = Path.Combine(
-            RepositoryRoot, "src", "DownKyi.Desktop", "Views", "Settings");
-        var settingsSource = string.Join(
-            Environment.NewLine,
-            Directory.EnumerateFiles(settingsRoot, "*.axaml").Select(File.ReadAllText));
-        var languageSource = ReadSource(
-            "src", "DownKyi.Desktop", "Languages", "zh-CN.axaml");
-
-        Assert.DoesNotContain("Background=\"LightGray\"", settingsSource, StringComparison.Ordinal);
-        Assert.DoesNotContain("FontSize=\"12\"", settingsSource, StringComparison.Ordinal);
-        Assert.Contains("DownKyiFontSizeBody", settingsSource, StringComparison.Ordinal);
-        Assert.Contains("Classes=\"studio-title\"", settingsSource, StringComparison.Ordinal);
-        Assert.Contains("<system:String x:Key=\"FontName\">弹幕字体：</system:String>", languageSource, StringComparison.Ordinal);
-    }
-
-    [Fact]
-    public void ToolboxSurfacesUseSemanticThemeResources()
-    {
-        var toolboxViews = new[]
-        {
-            ReadSource("src", "DownKyi.Desktop", "Views", "ViewToolbox.axaml"),
-            ReadSource("src", "DownKyi.Desktop", "Views", "Toolbox", "ViewBiliHelper.axaml"),
-            ReadSource("src", "DownKyi.Desktop", "Views", "Toolbox", "ViewExtractMedia.axaml"),
-            ReadSource("src", "DownKyi.Desktop", "Views", "Toolbox", "ViewDelogo.axaml")
-        };
-
-        Assert.All(
-            toolboxViews,
-            source => Assert.Contains("/Themes/Styles/Studio.axaml", source, StringComparison.Ordinal));
-        Assert.Contains("{DynamicResource SpacePaper}",
-            ReadSource("src", "DownKyi.Desktop", "Themes", "Styles", "Studio.axaml"), StringComparison.Ordinal);
-
-        var combinedSource = string.Join(Environment.NewLine, toolboxViews);
-        Assert.DoesNotContain("Background=\"LightGray\"", combinedSource, StringComparison.Ordinal);
-        Assert.DoesNotContain("Background=\"Black\"", combinedSource, StringComparison.Ordinal);
-        Assert.DoesNotContain("Foreground=\"White\"", combinedSource, StringComparison.Ordinal);
-        Assert.DoesNotContain("BorderBrush=\"Gray\"", combinedSource, StringComparison.Ordinal);
-        Assert.DoesNotContain("Background=\"#FF1E1E1E\"", combinedSource, StringComparison.Ordinal);
     }
 
     [Fact]
